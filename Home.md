@@ -1,10 +1,5 @@
 # Amadeus-AI Wiki
 
-> **v3.2.2 — Model Manager, Goal Tracking & Transport Refactor**
-> A secure autonomous AI operating layer built on Clean Architecture — autonomous tool execution, long-horizon planning, and multi-transport messaging unified under a single service layer.
-
----
-
 ## What is Amadeus?
 
 Amadeus is a **FastAPI-based autonomous AI backend** that provides:
