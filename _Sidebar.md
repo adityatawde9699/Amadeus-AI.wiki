@@ -1,7 +1,4 @@
 ## Amadeus-AI Wiki
-
-**v3.2.1 — Security Hardening & Observability Edition**
-
 ---
 
 ### Navigation
